@@ -1,0 +1,8 @@
+{
+  "bang": "anandtech",
+  "domain": "https://forums.anandtech.com",
+  "url": "https://forums.anandtech.com/search/search?keywords=%s",
+  "description": "AnandTech Forums",
+  "category": "Tech",
+  "subcategory": "Blogs"
+}
